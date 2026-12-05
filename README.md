@@ -151,7 +151,7 @@ Only in a limited sense. The system combines text and URL/style signals for **ex
 
 ## Run it
 
-1. Open `phishing_detection.ipynb` in Google Colab.
+1. Open `email-spam-detection-tfidf` in Google Colab.
 2. Run **Runtime → Restart session and run all**.
 3. The first cells install and download everything. The last cell launches the Gradio app.
 
