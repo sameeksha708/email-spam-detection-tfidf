@@ -37,19 +37,19 @@ The Gradio app shows a verdict and a "red flags" panel (links found, IP-address 
 
 **Classic spam: flagged with near-full confidence**
 
-![App: classic spam email](images/app_spam.png)
+![App: classic spam email](files/app_spam.png)
 
 **Polite credential-theft email: flagged, but with low confidence (0.67)**
 
 The model was trained mostly on spam, so well-written phishing with little spam vocabulary is the kind of email it is least sure about.
 
-![App: polite phishing email](images/app_polite_phishing.png)
+![App: polite phishing email](files/app_polite_phishing.png)
 
 **Legitimate marketing email: a false alarm (0.83)**
 
 A known limitation: promotional wording such as "sale" and "free" looks like spam to the model.
 
-![App: legitimate marketing email](images/app_marketing.png)
+![App: legitimate marketing email](files/app_marketing.png)
 
 ## Results
 
@@ -62,7 +62,7 @@ A known limitation: promotional wording such as "sale" and "free" looks like spa
 
 On 1,304 phishing emails in the test set, Logistic Regression missed 36 and raised 53 false alarms. Naive Bayes missed 83 and raised 23. Logistic Regression was chosen because missing phishing is usually the costlier mistake.
 
-![Confusion matrices](images/confusion_matrices.png)
+![Confusion matrices](files/confusion_matrices.png)
 
 *Confusion matrices for the text + URL/style models on the 3,500-email test set.*
 
@@ -94,7 +94,6 @@ Removing these source-specific words (plus the link placeholder token) lowered t
 
 The roughly 1.2-point drop is the part of the original score that came from recognizing email sources. **The final reported result is Logistic Regression, text only, leak words removed: Precision 0.9601, Recall 0.9594, F1 0.9597.**
 
-![Top words in the final model](images/top_words_final.png)
 
 *Words with the strongest influence in the final model. Before the cleanup, the "safe" side was dominated by source-specific words such as `enron`, `vince` and `linguistics`.*
 
