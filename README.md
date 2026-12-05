@@ -94,9 +94,6 @@ Removing these source-specific words (plus the link placeholder token) lowered t
 
 The roughly 1.2-point drop is the part of the original score that came from recognizing email sources. **The final reported result is Logistic Regression, text only, leak words removed: Precision 0.9601, Recall 0.9594, F1 0.9597.**
 
-
-*Words with the strongest influence in the final model. Before the cleanup, the "safe" side was dominated by source-specific words such as `enron`, `vince` and `linguistics`.*
-
 ### Threshold analysis (final model)
 
 | Threshold | Recall | Precision | Missed phishing | False alarms |
@@ -163,4 +160,4 @@ Python, Pandas, NumPy, scikit-learn, SciPy, Matplotlib, Seaborn, Hugging Face `d
 
 ## License
 
-Code: choose a license (for example MIT). Dataset: LGPL-3.0, see the [dataset page](https://huggingface.co/datasets/zefang-liu/phishing-email-dataset).
+Code: MIT License. Dataset: LGPL-3.0, see the [dataset page](https://huggingface.co/datasets/zefang-liu/phishing-email-dataset).
